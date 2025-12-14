@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ex.1</string>
+    <string name="button_left">&lt;-</string>
+    <string name="button_right">-&gt;</string>
+</resources>
