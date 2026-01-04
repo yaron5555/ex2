@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="wh">25dp</dimen>
+    <dimen name="hh">40dp</dimen>
+    <dimen name="whc">55dp</dimen>
+    <dimen name="mc">25dp</dimen>
+    <dimen name="mwh">55dp</dimen>
+    <dimen name="bw">80dp</dimen>
+    <dimen name="bh">55dp</dimen>
+    <dimen name="bs">35sp</dimen>
+</resources>

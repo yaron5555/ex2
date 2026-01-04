@@ -3,5 +3,8 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="pink_heart">#EB6291</color>
-    <color name="back">#CCB264</color>
+    <color name="back">#D1AF54</color>
+    <color name="map">#CDDC39</color>
+    <color name="list">#F2CBDB</color>
+    <color name="location">#0979D1</color>
 </resources>
