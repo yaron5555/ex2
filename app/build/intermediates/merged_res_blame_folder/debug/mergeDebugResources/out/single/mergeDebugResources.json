@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_item_score.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/item_score.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_fragment_list.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/fragment_list.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.ex1.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.example.ex1.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_activity_menu.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/xml_backup_rules.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_mouse_face_svgrepo_com.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/mouse_face_svgrepo_com.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_activity_high_score.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/activity_high_score.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_cat_smile_svgrepo_com.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/cat_smile_svgrepo_com.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_fragment_map.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_coin_svgrepo_com__1_.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/coin_svgrepo_com__1_.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/raw_cat.mp3.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/raw/cat.mp3"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_location.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/location.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_hurt_svgrepo_com.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/drawable/hurt_svgrepo_com.xml"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    }
+]

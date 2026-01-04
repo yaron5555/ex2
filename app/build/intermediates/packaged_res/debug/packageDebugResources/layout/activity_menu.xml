@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/back">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mouse_run"
+        android:textSize="55sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginBottom="95dp"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/menu_SWITCH_sensors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Use Sensors  "
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:minHeight="48dp"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/menu_SWITCH_fast"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fast Mood  "
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:minHeight="48dp"
+        android:layout_marginBottom="32dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/menu_BTN_scores"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/top_10_scores"
+        android:textSize="20sp"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/list"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/menu_BTN_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/map"
+        android:padding="25dp"
+        android:layout_marginTop="25dp"
+        android:textStyle="bold"
+        android:text="@string/start"
+        android:textSize="25sp" />
+
+</LinearLayout>

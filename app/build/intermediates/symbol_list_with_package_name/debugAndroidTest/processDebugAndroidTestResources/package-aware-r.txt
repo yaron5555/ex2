@@ -1,0 +1,3 @@
+com.example.ex1.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
