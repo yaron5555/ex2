@@ -14,7 +14,6 @@ import android.os.Looper
 import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.AppCompatImageView
-import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import com.google.android.gms.location.FusedLocationProviderClient
 import com.google.android.gms.location.LocationServices
@@ -25,11 +24,13 @@ import kotlin.random.Random
 class MainActivity : AppCompatActivity(), GameCallback {
 
     companion object {
-        private const val DELAY = 20L
-        private const val BASE_SPEED = 15f
-        private const val HIGH_SPEED = 25f
-        private const val LOCATION_PERMISSION_REQUEST_CODE = 1001
+        private const val DELAY = 30L
+        private const val BASE_SPEED = 12f
+        private const val HIGH_SPEED = 22f
+        private const val OBJECT_GAP = 500f
         private const val TAG_COIN = "COIN"
+        private const val AFEKA_LAT = 32.1151
+        private const val AFEKA_LON = 34.8178
     }
 
     // Managers
@@ -67,17 +68,13 @@ class MainActivity : AppCompatActivity(), GameCallback {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        // Init Services
         SignalManager.init(this)
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this)
-
-        // Init Logic with Callback
         gameManager = GameManager(this, 3)
 
         initViews()
         initSensors()
 
-        // Handle Intent Extras
         isSensorMode = intent.getBooleanExtra("KEY_SENSOR", false)
         if (intent.getBooleanExtra("KEY_FAST", false)) {
             objectSpeed = HIGH_SPEED
@@ -102,21 +99,18 @@ class MainActivity : AppCompatActivity(), GameCallback {
         btnLeft = findViewById(R.id.main_b_l)
         btnRight = findViewById(R.id.main_b_r)
 
-        // Lanes from XML
         laneViews.add(findViewById(R.id.lane_0))
         laneViews.add(findViewById(R.id.lane_1))
         laneViews.add(findViewById(R.id.lane_2))
         laneViews.add(findViewById(R.id.lane_3))
         laneViews.add(findViewById(R.id.lane_4))
 
-        // Falling Objects
         fallingObjects.add(findViewById(R.id.main_cat1))
         fallingObjects.add(findViewById(R.id.main_cat2))
         fallingObjects.add(findViewById(R.id.main_cat3))
         fallingObjects.add(findViewById(R.id.main_cat4))
         fallingObjects.add(findViewById(R.id.main_coin))
 
-        // Tag Coin
         findViewById<View>(R.id.main_coin).tag = TAG_COIN
     }
 
@@ -130,10 +124,13 @@ class MainActivity : AppCompatActivity(), GameCallback {
         updateLivesUI(3)
         updateMousePosition()
 
+        var startY = -OBJECT_GAP
 
         for (obj in fallingObjects) {
+            obj.visibility = View.VISIBLE
             resetObjectPosition(obj)
-            obj.y = -1000f
+            obj.y = startY
+            startY -= OBJECT_GAP
         }
 
         handler.post(gameRunnable)
@@ -158,13 +155,34 @@ class MainActivity : AppCompatActivity(), GameCallback {
 
     private fun resetObjectPosition(view: View) {
         view.y = -200f
-        val randomLane = Random.nextInt(5)
+
+        var randomLane = Random.nextInt(5)
+        var attempts = 0
+
+        while (isLaneOccupied(randomLane, view) && attempts < 5) {
+            randomLane = Random.nextInt(5)
+            attempts++
+        }
 
         val laneX = laneViews[randomLane].x
         val laneW = laneViews[randomLane].width
         view.x = laneX + (laneW / 2) - (view.width / 2)
 
         view.setTag(R.id.lane_0, randomLane)
+    }
+
+    private fun isLaneOccupied(lane: Int, currentView: View): Boolean {
+        for (other in fallingObjects) {
+            if (other == currentView) continue
+
+            if (other.y < 300) {
+                val otherLane = other.getTag(R.id.lane_0) as? Int
+                if (otherLane == lane) {
+                    return true
+                }
+            }
+        }
+        return false
     }
 
     private fun updateMousePosition() {
@@ -211,12 +229,12 @@ class MainActivity : AppCompatActivity(), GameCallback {
     private fun handleCrash(view: View) {
         resetObjectPosition(view)
         SignalManager.getInstance().vibrate()
-        SignalManager.getInstance().playSound(R.raw.cat)
+        SignalManager.getInstance().playSound(R.raw.cat, 2000)
         SignalManager.getInstance().toast(getString(R.string.crash))
         gameManager.reduceLife()
     }
 
-    //Interface Implementations (Callback)
+    //Interface Implementations
     override fun onScoreUpdate(score: Int) {
         scoreLabel.text = "$score"
     }
@@ -233,35 +251,24 @@ class MainActivity : AppCompatActivity(), GameCallback {
     }
 
     private fun updateLivesUI(lives: Int) {
-        heart1.visibility = if (lives >= 1) View.VISIBLE else View.INVISIBLE
+        heart3.visibility = if (lives >= 1) View.VISIBLE else View.INVISIBLE
         heart2.visibility = if (lives >= 2) View.VISIBLE else View.INVISIBLE
-        heart3.visibility = if (lives >= 3) View.VISIBLE else View.INVISIBLE
+        heart1.visibility = if (lives >= 3) View.VISIBLE else View.INVISIBLE
     }
 
+    //Location Logic (Updated)
     private fun checkAndFetchLocation() {
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
             fusedLocationClient.lastLocation.addOnSuccessListener { location ->
-                val lat = location?.latitude ?: 0.0
-                val lon = location?.longitude ?: 0.0
-                moveToHighScore(lat, lon)
+                if (location != null) {
+                    moveToHighScore(location.latitude, location.longitude)
+                } else {
+                    moveToHighScore(AFEKA_LAT, AFEKA_LON)
+                }
             }
         } else {
-            ActivityCompat.requestPermissions(
-                this,
-                arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION),
-                LOCATION_PERMISSION_REQUEST_CODE
-            )
-        }
-    }
-
-    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
-        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
-        if (requestCode == LOCATION_PERMISSION_REQUEST_CODE) {
-            if (grantResults.isNotEmpty() && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
-                checkAndFetchLocation()
-            } else {
-                moveToHighScore(0.0, 0.0)
-            }
+            // Afeka
+            moveToHighScore(AFEKA_LAT, AFEKA_LON)
         }
     }
 
@@ -274,6 +281,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
         finish()
     }
 
+    //Sensors
     private fun updateControlsVisibility() {
         val visibility = if (isSensorMode) View.INVISIBLE else View.VISIBLE
         btnLeft.visibility = visibility
@@ -298,6 +306,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
         override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
     }
 
+    //Lifecycle
     override fun onPause() {
         super.onPause()
         isGameRunning = false
@@ -309,7 +318,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
 
     override fun onResume() {
         super.onResume()
-        if(!gameManager.isGameOver) {
+        if (!gameManager.isGameOver) {
             isGameRunning = true
             handler.post(gameRunnable)
             if (isSensorMode && accSensor != null) {

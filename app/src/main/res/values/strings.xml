@@ -9,8 +9,10 @@
     <string name="menu">Menu</string>
     <string name="location">Location</string>
     <string name="mouse_run">Mouse Run</string>
-    <string name="crash">CRASH!</string>
+
     <string name="bonus">Bonus!</string>
+    <string name="crash">CRASH!</string>
     <string name="game_over">GAME OVER</string>
+
 
 </resources>

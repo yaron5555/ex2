@@ -43,16 +43,15 @@ class SignalManager private constructor(context: Context) {
         }
     }
 
-    fun playSound(resId: Int) {
+    fun playSound(resId: Int, startFrom: Int = 0) {
         contextRef.get()?.let { context ->
             if (mediaPlayer == null) {
                 mediaPlayer = MediaPlayer.create(context, resId)
             }
-            if (mediaPlayer?.isPlaying == true) {
-                mediaPlayer?.seekTo(0)
-            } else {
-                mediaPlayer?.start()
-            }
+
+            // כאן השינוי: אנחנו מדלגים לנקודה הרצויה לפני הניגון
+            mediaPlayer?.seekTo(startFrom)
+            mediaPlayer?.start()
         }
     }
 }
