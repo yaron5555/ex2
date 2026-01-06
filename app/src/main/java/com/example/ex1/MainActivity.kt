@@ -50,7 +50,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
     private val fallingObjects = ArrayList<AppCompatImageView>()
 
     // Logic Variables
-    private var mouseLane = 2
+    private var mouseLane = 2 //middle
     private val handler = Handler(Looper.getMainLooper())
     private var isGameRunning = false
     private var objectSpeed = BASE_SPEED
