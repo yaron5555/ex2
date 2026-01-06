@@ -17,9 +17,12 @@
     <dimen name="wh">25dp</dimen>
     <dimen name="whc">55dp</dimen>
     <string name="app_name">Ex.1</string>
+    <string name="bonus">Bonus!</string>
     <string name="button_left">←</string>
     <string name="button_right">→</string>
+    <string name="crash">CRASH!</string>
     <string name="enter_your_name">Enter your name</string>
+    <string name="game_over">GAME OVER</string>
     <string name="location">Location</string>
     <string name="menu">Menu</string>
     <string name="mouse_run">Mouse Run</string>

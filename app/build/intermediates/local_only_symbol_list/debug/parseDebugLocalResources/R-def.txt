@@ -24,6 +24,11 @@ drawable ic_launcher_foreground
 drawable location
 drawable mouse_face_svgrepo_com
 id google_map
+id lane_0
+id lane_1
+id lane_2
+id lane_3
+id lane_4
 id list_BTN_back
 id list_BTN_enter
 id list_EDT_name
@@ -44,6 +49,7 @@ id main_coin
 id main_heart1
 id main_heart2
 id main_heart3
+id main_lanes_container
 id main_mouse
 id map_LBL_title
 id menu_BTN_scores
@@ -62,9 +68,12 @@ mipmap ic_launcher
 mipmap ic_launcher_round
 raw cat
 string app_name
+string bonus
 string button_left
 string button_right
+string crash
 string enter_your_name
+string game_over
 string location
 string menu
 string mouse_run

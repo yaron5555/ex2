@@ -4,6 +4,7 @@ package com.example.ex1.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -20,6 +21,21 @@ import java.lang.String;
 public final class ActivityMainBinding implements ViewBinding {
   @NonNull
   private final RelativeLayout rootView;
+
+  @NonNull
+  public final View lane0;
+
+  @NonNull
+  public final View lane1;
+
+  @NonNull
+  public final View lane2;
+
+  @NonNull
+  public final View lane3;
+
+  @NonNull
+  public final View lane4;
 
   @NonNull
   public final RelativeLayout main;
@@ -58,16 +74,26 @@ public final class ActivityMainBinding implements ViewBinding {
   public final MaterialTextView mainLBLScore;
 
   @NonNull
+  public final LinearLayout mainLanesContainer;
+
+  @NonNull
   public final AppCompatImageView mainMouse;
 
-  private ActivityMainBinding(@NonNull RelativeLayout rootView, @NonNull RelativeLayout main,
-      @NonNull MaterialButton mainBL, @NonNull MaterialButton mainBR,
+  private ActivityMainBinding(@NonNull RelativeLayout rootView, @NonNull View lane0,
+      @NonNull View lane1, @NonNull View lane2, @NonNull View lane3, @NonNull View lane4,
+      @NonNull RelativeLayout main, @NonNull MaterialButton mainBL, @NonNull MaterialButton mainBR,
       @NonNull AppCompatImageView mainCat1, @NonNull AppCompatImageView mainCat2,
       @NonNull AppCompatImageView mainCat3, @NonNull AppCompatImageView mainCat4,
       @NonNull AppCompatImageView mainCoin, @NonNull AppCompatImageView mainHeart1,
       @NonNull AppCompatImageView mainHeart2, @NonNull AppCompatImageView mainHeart3,
-      @NonNull MaterialTextView mainLBLScore, @NonNull AppCompatImageView mainMouse) {
+      @NonNull MaterialTextView mainLBLScore, @NonNull LinearLayout mainLanesContainer,
+      @NonNull AppCompatImageView mainMouse) {
     this.rootView = rootView;
+    this.lane0 = lane0;
+    this.lane1 = lane1;
+    this.lane2 = lane2;
+    this.lane3 = lane3;
+    this.lane4 = lane4;
     this.main = main;
     this.mainBL = mainBL;
     this.mainBR = mainBR;
@@ -80,6 +106,7 @@ public final class ActivityMainBinding implements ViewBinding {
     this.mainHeart2 = mainHeart2;
     this.mainHeart3 = mainHeart3;
     this.mainLBLScore = mainLBLScore;
+    this.mainLanesContainer = mainLanesContainer;
     this.mainMouse = mainMouse;
   }
 
@@ -110,6 +137,36 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.lane_0;
+      View lane0 = ViewBindings.findChildViewById(rootView, id);
+      if (lane0 == null) {
+        break missingId;
+      }
+
+      id = R.id.lane_1;
+      View lane1 = ViewBindings.findChildViewById(rootView, id);
+      if (lane1 == null) {
+        break missingId;
+      }
+
+      id = R.id.lane_2;
+      View lane2 = ViewBindings.findChildViewById(rootView, id);
+      if (lane2 == null) {
+        break missingId;
+      }
+
+      id = R.id.lane_3;
+      View lane3 = ViewBindings.findChildViewById(rootView, id);
+      if (lane3 == null) {
+        break missingId;
+      }
+
+      id = R.id.lane_4;
+      View lane4 = ViewBindings.findChildViewById(rootView, id);
+      if (lane4 == null) {
+        break missingId;
+      }
+
       RelativeLayout main = (RelativeLayout) rootView;
 
       id = R.id.main_b_l;
@@ -178,15 +235,21 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.main_lanes_container;
+      LinearLayout mainLanesContainer = ViewBindings.findChildViewById(rootView, id);
+      if (mainLanesContainer == null) {
+        break missingId;
+      }
+
       id = R.id.main_mouse;
       AppCompatImageView mainMouse = ViewBindings.findChildViewById(rootView, id);
       if (mainMouse == null) {
         break missingId;
       }
 
-      return new ActivityMainBinding((RelativeLayout) rootView, main, mainBL, mainBR, mainCat1,
-          mainCat2, mainCat3, mainCat4, mainCoin, mainHeart1, mainHeart2, mainHeart3, mainLBLScore,
-          mainMouse);
+      return new ActivityMainBinding((RelativeLayout) rootView, lane0, lane1, lane2, lane3, lane4,
+          main, mainBL, mainBR, mainCat1, mainCat2, mainCat3, mainCat4, mainCoin, mainHeart1,
+          mainHeart2, mainHeart3, mainLBLScore, mainLanesContainer, mainMouse);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
