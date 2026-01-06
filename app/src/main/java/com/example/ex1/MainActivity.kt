@@ -1,13 +1,8 @@
 package com.example.ex1
 
 import android.Manifest
-import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.hardware.Sensor
-import android.hardware.SensorEvent
-import android.hardware.SensorEventListener
-import android.hardware.SensorManager
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -25,8 +20,12 @@ class MainActivity : AppCompatActivity(), GameCallback {
 
     companion object {
         private const val DELAY = 30L
+
+        //Speed
+        private const val SLOW_SPEED = 5f
         private const val BASE_SPEED = 12f
-        private const val HIGH_SPEED = 22f
+        private const val HIGH_SPEED = 25f
+
         private const val OBJECT_GAP = 500f
         private const val TAG_COIN = "COIN"
         private const val AFEKA_LAT = 32.1151
@@ -35,6 +34,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
 
     // Managers
     private lateinit var gameManager: GameManager
+    private lateinit var tiltDetector: TiltDetector
 
     // UI Views
     private lateinit var mouseView: AppCompatImageView
@@ -55,11 +55,8 @@ class MainActivity : AppCompatActivity(), GameCallback {
     private var isGameRunning = false
     private var objectSpeed = BASE_SPEED
 
-    // Sensors
-    private lateinit var sensorManager: SensorManager
-    private var accSensor: Sensor? = null
+    // Mode Flags
     private var isSensorMode = false
-    private var lastSensorTimestamp: Long = 0
 
     // Location
     private lateinit var fusedLocationClient: FusedLocationProviderClient
@@ -76,6 +73,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
         initSensors()
 
         isSensorMode = intent.getBooleanExtra("KEY_SENSOR", false)
+
         if (intent.getBooleanExtra("KEY_FAST", false)) {
             objectSpeed = HIGH_SPEED
         }
@@ -115,8 +113,27 @@ class MainActivity : AppCompatActivity(), GameCallback {
     }
 
     private fun initSensors() {
-        sensorManager = getSystemService(Context.SENSOR_SERVICE) as SensorManager
-        accSensor = sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER)
+        tiltDetector = TiltDetector(this, object : TiltDetector.TiltCallback {
+            override fun tiltLeft() {
+                if (isSensorMode) moveLeft()
+            }
+
+            override fun tiltRight() {
+                if (isSensorMode) moveRight()
+            }
+
+            override fun tiltFast() {
+                if (isSensorMode) objectSpeed = HIGH_SPEED
+            }
+
+            override fun tiltSlow() {
+                if (isSensorMode) objectSpeed = SLOW_SPEED
+            }
+
+            override fun tiltNormal() {
+                if (isSensorMode) objectSpeed = BASE_SPEED
+            }
+        })
     }
 
     private fun startGame() {
@@ -256,7 +273,7 @@ class MainActivity : AppCompatActivity(), GameCallback {
         heart1.visibility = if (lives >= 3) View.VISIBLE else View.INVISIBLE
     }
 
-    //Location Logic (Updated)
+    //Location Logic
     private fun checkAndFetchLocation() {
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
             fusedLocationClient.lastLocation.addOnSuccessListener { location ->
@@ -267,7 +284,6 @@ class MainActivity : AppCompatActivity(), GameCallback {
                 }
             }
         } else {
-            // Afeka
             moveToHighScore(AFEKA_LAT, AFEKA_LON)
         }
     }
@@ -281,49 +297,26 @@ class MainActivity : AppCompatActivity(), GameCallback {
         finish()
     }
 
-    //Sensors
     private fun updateControlsVisibility() {
         val visibility = if (isSensorMode) View.INVISIBLE else View.VISIBLE
         btnLeft.visibility = visibility
         btnRight.visibility = visibility
     }
 
-    private val sensorEventListener = object : SensorEventListener {
-        override fun onSensorChanged(event: SensorEvent?) {
-            if (event == null || !isGameRunning) return
-            val x = event.values[0]
-
-            if (System.currentTimeMillis() - lastSensorTimestamp > 300) {
-                if (x > 2.0) {
-                    moveLeft()
-                    lastSensorTimestamp = System.currentTimeMillis()
-                } else if (x < -2.0) {
-                    moveRight()
-                    lastSensorTimestamp = System.currentTimeMillis()
-                }
-            }
-        }
-        override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
-    }
-
     //Lifecycle
-    override fun onPause() {
-        super.onPause()
-        isGameRunning = false
-        handler.removeCallbacks(gameRunnable)
-        if (isSensorMode) {
-            sensorManager.unregisterListener(sensorEventListener)
-        }
-    }
-
     override fun onResume() {
         super.onResume()
         if (!gameManager.isGameOver) {
             isGameRunning = true
             handler.post(gameRunnable)
-            if (isSensorMode && accSensor != null) {
-                sensorManager.registerListener(sensorEventListener, accSensor, SensorManager.SENSOR_DELAY_GAME)
-            }
+            if (isSensorMode) tiltDetector.start()
         }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        isGameRunning = false
+        handler.removeCallbacks(gameRunnable)
+        if (isSensorMode) tiltDetector.stop()
     }
 }

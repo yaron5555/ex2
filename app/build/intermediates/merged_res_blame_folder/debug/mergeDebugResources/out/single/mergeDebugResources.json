@@ -4,12 +4,12 @@
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-anydpi/ic_launcher_round.xml"
     },
     {
-        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_item_score.xml.flat",
-        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/item_score.xml"
-    },
-    {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_item_score.xml.flat",
+        "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/item_score.xml"
     },
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_fragment_list.xml.flat",
@@ -18,10 +18,6 @@
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/mipmap-xxhdpi/ic_launcher.webp"
-    },
-    {
-        "merged": "com.example.ex1.app-debug-38:/layout_activity_main.xml.flat",
-        "source": "com.example.ex1.app-main-40:/layout/activity_main.xml"
     },
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/mipmap-hdpi_ic_launcher.webp.flat",
@@ -74,6 +70,10 @@
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/layout_activity_high_score.xml.flat",
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/activity_high_score.xml"
+    },
+    {
+        "merged": "com.example.ex1.app-debug-38:/layout_activity_menu.xml.flat",
+        "source": "com.example.ex1.app-main-40:/layout/activity_menu.xml"
     },
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-debug-38:/drawable_cat_smile_svgrepo_com.xml.flat",

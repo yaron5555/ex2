@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-44:12
-INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-44:12
-INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-44:12
-INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-44:12
+ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:2:1-45:12
 MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/yaronmadar/.gradle/caches/8.13/transforms/de2238355f1742b13f43edfd048dd3de/transformed/viewbinding-8.7.3/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.11.0] /Users/yaronmadar/.gradle/caches/8.13/transforms/69bca7c60a9c95f4103c9071515cbc3a/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/yaronmadar/.gradle/caches/8.13/transforms/ef0c1d014512ed929bb094940b6c7122/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
@@ -84,8 +84,8 @@ ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManif
 	android:name
 		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:8:22-78
 application
-ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:10:5-42:19
-INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:10:5-42:19
+ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:10:5-43:19
+INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:10:5-43:19
 MERGED from [com.google.android.material:material:1.11.0] /Users/yaronmadar/.gradle/caches/8.13/transforms/69bca7c60a9c95f4103c9071515cbc3a/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] /Users/yaronmadar/.gradle/caches/8.13/transforms/69bca7c60a9c95f4103c9071515cbc3a/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/yaronmadar/.gradle/caches/8.13/transforms/ef0c1d014512ed929bb094940b6c7122/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
@@ -151,23 +151,25 @@ ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManif
 	android:name
 		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:26:27-74
 activity#com.example.ex1.MainActivity
-ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:30:9-32:40
+ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:30:9-33:40
+	android:screenOrientation
+		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:32:13-49
 	android:exported
-		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:32:13-37
+		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:33:13-37
 	android:name
 		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:31:13-41
 activity#com.example.ex1.HighScoreActivity
-ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:34:9-36:40
+ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:35:9-37:40
 	android:exported
-		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:36:13-37
+		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:37:13-37
 	android:name
-		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:35:13-46
+		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:36:13-46
 meta-data#com.google.android.geo.API_KEY
-ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:38:9-40:71
+ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:39:9-41:71
 	android:value
-		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:40:13-68
+		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:41:13-68
 	android:name
-		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:39:13-58
+		ADDED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml:40:13-58
 uses-sdk
 INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/yaronmadar/AndroidStudioProjects/Ex1/app/src/main/AndroidManifest.xml

@@ -4,16 +4,16 @@
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/activity_menu.xml"
     },
     {
+        "merged": "com.example.ex1.app-mergeDebugResources-37:/layout/activity_menu.xml",
+        "source": "com.example.ex1.app-main-40:/layout/activity_menu.xml"
+    },
+    {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-mergeDebugResources-37:/layout/fragment_list.xml",
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/fragment_list.xml"
     },
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-mergeDebugResources-37:/layout/activity_high_score.xml",
         "source": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-main-40:/layout/activity_high_score.xml"
-    },
-    {
-        "merged": "com.example.ex1.app-mergeDebugResources-37:/layout/activity_main.xml",
-        "source": "com.example.ex1.app-main-40:/layout/activity_main.xml"
     },
     {
         "merged": "/Users/yaronmadar/.gradle/daemon/8.13/com.example.ex1.app-mergeDebugResources-37:/layout/activity_main.xml",

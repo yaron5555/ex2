@@ -73,13 +73,17 @@ string button_left
 string button_right
 string crash
 string enter_your_name
+string fast_mood
 string game_over
 string location
 string menu
 string mouse_run
+string myscores
+string scores_list
 string start
 string submit_score
 string top_10_scores
+string use_sensors
 style Base.Theme.Ex1
 style Theme.Ex1
 xml backup_rules

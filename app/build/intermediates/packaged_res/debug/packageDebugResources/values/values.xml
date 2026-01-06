@@ -22,13 +22,17 @@
     <string name="button_right">→</string>
     <string name="crash">CRASH!</string>
     <string name="enter_your_name">Enter your name</string>
+    <string name="fast_mood">"Fast Mood  "</string>
     <string name="game_over">GAME OVER</string>
     <string name="location">Location</string>
     <string name="menu">Menu</string>
     <string name="mouse_run">Mouse Run</string>
+    <string name="myscores">MyScores</string>
+    <string name="scores_list">SCORES_LIST</string>
     <string name="start">START GAME</string>
     <string name="submit_score">Submit Score</string>
     <string name="top_10_scores">TOP 10 scores</string>
+    <string name="use_sensors">"Use Sensors  "</string>
     <style name="Base.Theme.Ex1" parent="Theme.Material3.DayNight.NoActionBar">
         
         
